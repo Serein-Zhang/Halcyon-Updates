@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Halcyon</title>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Mon, 30 Nov 2026 21:21:35 -0500</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Serein-Zhang/Halcyon-Updates/releases/download/beta0.3-build4/Halcyon-0.3.0.zip" length="7023397" type="application/octet-stream" sparkle:edSignature="AL41nsXivaEfeIroEv4yMv/YyMk4bm/WLuHtQFgq9VbxPCmRbnmIAmz9+PPuiJ9hKAr3+Gl5xyI1li1K4nFRCg=="/>
+        </item>
+    </channel>
+</rss>

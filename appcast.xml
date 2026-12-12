@@ -3,6 +3,15 @@
     <channel>
         <title>Halcyon</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Sat, 12 Dec 2026 00:03:32 -0500</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Serein-Zhang/Halcyon-Updates/releases/download/beta0.5.0-build7/Halcyon-0.5.0.zip" length="15349277" type="application/octet-stream" sparkle:edSignature="SjMmD+PkAa0LNTM+4WmISuJSsZ4PgpG6b9ddRMPBZ1q9elZxWdZxGBJUbYa85c6nMQOL64iR7U7tTIKz7stcAA=="/>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Sun, 06 Dec 2026 13:32:52 -0500</pubDate>
             <sparkle:channel>beta</sparkle:channel>
